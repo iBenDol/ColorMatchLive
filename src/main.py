@@ -1,8 +1,11 @@
 """Entry point for ColorMatchLive."""
 
+from color_match_live.ui.main_window import build_application
+
 
 def main() -> None:
-    print("ColorMatchLive is ready. Configure capture and UI in future phases.")
+    app = build_application()
+    app.exec()
 
 
 if __name__ == "__main__":
