@@ -43,6 +43,7 @@ pytest
 
 The project will grow in phases:
 
+0. Phase -2: environment preflight checks (see `docs/phase_-2.md`).
 1. Base structure, dependencies, and tests (current).
 2. Video capture and preview.
 3. Colorimetric calculations.
