@@ -1,10 +1,12 @@
 """Entry point for ColorMatchLive."""
 
+import sys
+
 from color_match_live.ui.main_window import build_application
 
 
 def main() -> None:
-    app = build_application()
+    app, _window = build_application(sys.argv)
     app.exec()
 
 

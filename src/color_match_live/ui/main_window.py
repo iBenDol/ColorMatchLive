@@ -138,11 +138,12 @@ class MainWindow(QtWidgets.QMainWindow):
             )
 
 
-def build_application() -> QtWidgets.QApplication:
+def build_application(argv: Optional[list[str]] = None) -> tuple[QtWidgets.QApplication, MainWindow]:
     """Create the Qt application instance."""
 
-    app = QtWidgets.QApplication()
+    app = QtWidgets.QApplication(argv or [])
     window = MainWindow()
     window.resize(1200, 700)
     window.show()
-    return app
+    app.main_window = window
+    return app, window
